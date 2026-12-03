@@ -1,0 +1,31 @@
+nav{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    border-bottom: solid black 2px;
+    padding: 10px;
+    background-color: lightgrey;
+}
+nav a{
+    display: flex;
+    justify-content: center;
+    border: solid black 2px;
+    width: 100px;
+    height: 20px;
+    background-color: grey;
+    border-radius: 8px;
+}
+body{
+    background-color: #212121;
+    color: aliceblue;
+}
+#wrapper{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+}
+.form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
