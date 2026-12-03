@@ -12,6 +12,10 @@ form.addEventListener('submit',(e)=>{
     } 
     else{
        const bmi=(weight/((height*height)/10000)).toFixed(2)
-       results.innerHTML=`${bmi}`
+       results.innerHTML=`<span>${bmi}</span>`
     }
 })
+//.value gives you a string even if a user enters a number
+//parseInt() convert that string into a number
+//preventDefault()-->>Prevents the browser's default action
+//like page reloading

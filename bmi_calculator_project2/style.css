@@ -27,3 +27,8 @@ button{
 body{
     background-color: grey;
 }
+#results{
+    display: flex;
+    margin-left: 170px;
+    margin-top: 20px;
+}
