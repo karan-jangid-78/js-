@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events</title>
+</head>
+<body style="background-color: #414141; color: aliceblue;">
+    <div>
+    <h2>Amazing images</h2>
+    <ul id="images">
+        <li><img width="200px" id="photoshop" src="https://images.pexels.com/photos/3561339/pexels-photo-3561339.jpeg?auto=compress&cs=tinysrgb&w=1600&lazy=load"
+            alt="photoshop"></li>
+
+        <li><img width="200px" id="japan" src="https://images.pexels.com/photos/3532553/pexels-photo-3532553.jpeg?auto=compress&cs=tinysrgb&w=1600&lazy=load"
+             alt=""></li>
+
+        <li><img width="200px" id="river" src="https://images.pexels.com/photos/3532551/pexels-photo-3532551.jpeg?auto=compress&cs=tinysrgb&w=1600&lazy=load" 
+            alt=""></li>
+
+        <li><img width="200px" id="owl" src="https://images.pexels.com/photos/3532552/pexels-photo-3532552.jpeg?auto=compress&cs=tinysrgb&w=1600&lazy=load"
+            alt=""></li>
+
+        <li><img width="200px" id="prayer" src="https://images.pexels.com/photos/2522671/pexels-photo-2522671.jpeg?auto=compress&cs=tinysrgb&w=1600&lazy=load" 
+            alt=""></li>
+             <!-- alt="" onclick="alert('prayer clicked')"></li>
+            this is not a good thing because it mixes js and html
+            and not feasable on large scale -->
+            <li style="color:aliceblue;"><a id="google" href="https://google.com">google</a></li>
+    </ul>
+</div>
+</body>
+<script>
+    //Events
+    // document.querySelector('#owl').onclick=function(){
+    //     alert('owl clicked')
+    // }
+    //this is not good because it has low features
+    //use eventlistener 
+    //type,timestamp,preventDefault
+    //target,toElement,srcElement,currentTarget,clientX,clientY
+    //screenX,screenY
+    //altkey,ctrlkey,shiftkey,keycode
+    // document.querySelector('#images').addEventListener('click',function(e){
+    //     // console.log('ul clicked ')
+    // },false)
+    // document.querySelector('#owl').addEventListener('click',function(e){
+    //     // console.log('owl clicked')
+    //     e.stopPropagation()
+    // },false)
+    //bydefault is false which is known as event bubbling
+    //event bubbling-->>from inside to outside or bottom to top
+    //for true it is called as event capturing
+    //event capturing-->>from outside to inside or top to bottom
+    //this all is known as propagation of event
+    // document.querySelector('#google').addEventListener('click',(e)=>{
+    //     console.log('google clicked')
+    //     e.preventDefault()
+    //     e.stopPropagation()
+    // })
+    // document.querySelector('#images').addEventListener('click',
+    //     function(e){
+    //         // console.log(e)
+    //         // console.log(e.target)
+    //         // console.log(e.target.tagName)
+    //         if(e.target.tagName==='IMG'){
+    //              e.target.parentNode.remove()
+    //         }
+            
+    //     }
+    // )
+    //Asynchronous js
+    //setTimeout() and setInterval() are Web APIs provided by the browser, not core JavaScript language features 
+    </script>
+</html>
